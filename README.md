@@ -1,0 +1,2 @@
+# REBOOT 2035
+Site estático independente, em português. Abra index.html ou sirva a pasta com `python -m http.server 8000`. Na Vercel: preset Other, sem build, saída `.`. Envie todos os arquivos, incluindo assets. Não há contas, API ou persistência. XP apenas em memória. Ilustrações de cenário reaproveitadas das criações anteriores; diagramas SVG novos, esquemáticos. Não são avatares controláveis. Atividades físicas exigem supervisão. 
